@@ -156,19 +156,19 @@ internal class Abs : MonoBehaviour
 		_attackCommands.GetState("EB 9").GetAction<Wait>(9).time = 0.5f;
 		_attackCommands.GetState("Aim").GetAction<SendEventByName>(10).delay = 0.75f;
 		_attackCommands.GetState("Aim").GetAction<Wait>(11).time = 0.75f;
-		_attackCommands.GetState("Eb Extra Wait").GetAction<Wait>(0).time = 0.01f;
+		_attackCommands.GetState("Eb Extra Wait").GetAction<Wait>(0).time = 0.1f;
 		_attackChoices.GetState("Nail Top Sweep").GetAction<SendEventByName>(1).delay = 0.01f;
 		_attackChoices.GetState("Nail Top Sweep").GetAction<SendEventByName>(2).delay = 0.01f;
 		_attackChoices.GetState("Nail Top Sweep").GetAction<SendEventByName>(3).delay = 3.05f;
 		_attackChoices.GetState("Nail Top Sweep").GetAction<Wait>(4).time = 1f;
-		_control.GetState("Rage Comb").GetAction<Wait>(0).time = 0.01f;
+		_control.GetState("Rage Comb").GetAction<Wait>(0).time = 0.1f;
+		_attackChoices.GetState("Nail L Sweep").GetAction<SendEventByName>(1).delay = 0.01f;
 		_attackChoices.GetState("Nail L Sweep").GetAction<SendEventByName>(1).delay = 1.01f;
-		_attackChoices.GetState("Nail L Sweep").GetAction<SendEventByName>(1).delay = 2.01f;
-		_attackChoices.GetState("Nail L Sweep").GetAction<SendEventByName>(2).delay = 3.01f;
+		_attackChoices.GetState("Nail L Sweep").GetAction<SendEventByName>(2).delay = 2.01f;
 		_attackChoices.GetState("Nail L Sweep").GetAction<Wait>(3).time = 1f;
+		_attackChoices.GetState("Nail R Sweep").GetAction<SendEventByName>(1).delay = 0.01f;
 		_attackChoices.GetState("Nail R Sweep").GetAction<SendEventByName>(1).delay = 1.01f;
-		_attackChoices.GetState("Nail R Sweep").GetAction<SendEventByName>(1).delay = 2.01f;
-		_attackChoices.GetState("Nail R Sweep").GetAction<SendEventByName>(2).delay = 3.01f;
+		_attackChoices.GetState("Nail R Sweep").GetAction<SendEventByName>(2).delay = 2.01f;
 		_attackChoices.GetState("Nail R Sweep").GetAction<Wait>(3).time = 1f;
 		
 		Log("fin.");
@@ -248,7 +248,7 @@ internal class Abs : MonoBehaviour
 			_attackCommands.GetState("EB 1").GetAction<SendEventByName>(3).delay = 0.5f;
 			_attackCommands.GetState("EB 1").GetAction<SendEventByName>(8).delay = 0.5f;
 			_attackCommands.GetState("EB 1").GetAction<SendEventByName>(9).delay = 0.5f;
-			_attackCommands.GetState("EB 1").GetAction<Wait>(10).time = 0.01f;
+			_attackCommands.GetState("EB 1").GetAction<Wait>(10).time = 0.1f;
 			_attackCommands.GetState("EB 2").GetAction<SendEventByName>(3).delay = 0.5f;
 			_attackCommands.GetState("EB 2").GetAction<SendEventByName>(4).delay = 0.5f;
 			_attackCommands.GetState("EB 2").GetAction<SendEventByName>(8).delay = 0.5f;
@@ -258,7 +258,7 @@ internal class Abs : MonoBehaviour
 			_attackCommands.GetState("EB 3").GetAction<SendEventByName>(4).delay = 0.5f;
 			_attackCommands.GetState("EB 3").GetAction<SendEventByName>(8).delay = 0.5f;
 			_attackCommands.GetState("EB 3").GetAction<SendEventByName>(9).delay = 0.5f;
-			_attackCommands.GetState("EB 3").GetAction<Wait>(10).time = 0.01f;
+			_attackCommands.GetState("EB 3").GetAction<Wait>(10).time = 0.1f;
 		}
 		if (_hm.hp < _phaseControl.FsmVariables.GetFsmInt("P3 A1 Rage").Value + 30 && !disableBeamSet)
 		{
